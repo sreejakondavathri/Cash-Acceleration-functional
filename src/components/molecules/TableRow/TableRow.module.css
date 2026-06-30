@@ -1,0 +1,14 @@
+.row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+
+  padding: 14px 16px;
+
+  min-height: 56px;
+}
+
+.multiLineCell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}

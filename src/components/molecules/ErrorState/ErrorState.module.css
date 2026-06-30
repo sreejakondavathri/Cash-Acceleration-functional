@@ -1,0 +1,8 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 250px;
+  border: 1px solid #ff4d4f;
+  border-radius: 12px;
+}
